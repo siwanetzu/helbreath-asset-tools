@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "helbreath-asset-tools"
+version = "0.1.0"
+description = "Read, edit, build and render Helbreath PAK sprites and AMD maps"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "siwanetzu" }]
+keywords = ["helbreath", "sprites", "maps", "modding", "game-preservation"]
+classifiers = [
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Topic :: Games/Entertainment",
+  "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+]
+dependencies = ["Pillow>=9.1"]
+
+[project.urls]
+Homepage = "https://github.com/siwanetzu/helbreath-asset-tools"
+Issues = "https://github.com/siwanetzu/helbreath-asset-tools/issues"
+
+[project.scripts]
+hbassets = "hbassets.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hbassets = ["tiles-v382.json"]

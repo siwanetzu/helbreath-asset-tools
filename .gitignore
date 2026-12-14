@@ -1,0 +1,13 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.DS_Store
+
+# Game files belong to their owners. Never commit them here.
+*.pak
+*.PAK
+*.amd
+*.AMD
+/out/
